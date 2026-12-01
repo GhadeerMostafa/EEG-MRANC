@@ -12,7 +12,7 @@ Languages: [English](README.md) | [Deutsch](docs/accessibility/README.de.md) | [
 </p>
 
 <p align="center">
-  <strong>Developed by: Ghadeer Mostafa</strong><br>
+  <strong>Developed by: Ghadeer Mostafa (he/him)</strong><br>
   <a href="https://github.com/GhadeerMostafa/EEG-MRANC">github.com/GhadeerMostafa/EEG-MRANC</a>
 </p>
 
