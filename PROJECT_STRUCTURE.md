@@ -1,6 +1,6 @@
 # MRANC Project Structure (v2)
 
-Developed by **Ghadeer Mostafa**. Canonical layout introduced to consolidate scattered root folders.
+Developed by **Ghadeer Mostafa** (he/him). Canonical layout introduced to consolidate scattered root folders.
 
 ## Top-level layout
 
