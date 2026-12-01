@@ -1,6 +1,6 @@
 # MRANC Project Features and Command Reference
 
-**Developed by: Ghadeer Mostafa**  
+**Developed by: Ghadeer Mostafa (he/him).**  
 **Repository:** [github.com/GhadeerMostafa/EEG-MRANC](https://github.com/GhadeerMostafa/EEG-MRANC)
 
 This document is the comprehensive capability map for the MRANC repository. Every major feature includes the command needed to run it from the **repository root**. Commands use Windows `py`; on Linux or macOS, use `python3` instead.
